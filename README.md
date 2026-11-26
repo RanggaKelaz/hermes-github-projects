@@ -53,6 +53,5 @@ Cleanup only works from the same active workspace, for the exact verified remote
 ## Local validation
 
 ```bash
-python -m unittest discover -s tests -v
 hermes plugins doctor . --ci
 ```
