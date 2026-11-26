@@ -1,0 +1,5 @@
+name: hermes-github-projects
+version: "0.1.0"
+description: Publish generated project folders to private GitHub repos with confirmation-gated local cleanup
+provides_tools:
+  - publish_project
